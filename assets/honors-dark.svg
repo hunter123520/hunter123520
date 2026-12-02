@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 186" width="920" height="186" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  
+  <rect x="1" y="1" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="17" y="15" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="61" y="28.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#e95c31">1ST PLACE</text>
+  <text x="279" y="28.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2025</text>
+  <text x="17" y="53" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Huawei Seeds for the Future</text>
+  <text x="17" y="71" class="sans" font-size="11.5" fill="#94a3b8">National winner · BeeShield team</text>
+  <rect x="313" y="1" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="329" y="15" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="373" y="28.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#08d3c7">TOP 20 FELLOW</text>
+  <text x="591" y="28.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2024</text>
+  <text x="329" y="53" class="sans" font-size="14" font-weight="700" fill="#f8fafc">Huawei LEAP Shenzhen</text>
+  <text x="329" y="71" class="sans" font-size="11.5" fill="#94a3b8">Sub-Saharan Africa 5G, AI &amp; Cloud camp</text>
+  <rect x="625" y="1" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="641" y="15" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="685" y="28.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#e95c31">3RD PLACE</text>
+  <text x="903" y="28.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2024</text>
+  <text x="641" y="53" class="sans" font-size="14" font-weight="700" fill="#f8fafc">National AI Competition</text>
+  <text x="641" y="71" class="sans" font-size="11.5" fill="#94a3b8">Growth AI Smart Agriculture platform</text>
+  <rect x="1" y="99" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="17" y="113" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="61" y="126.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#08d3c7">3RD PLACE</text>
+  <text x="279" y="126.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2024</text>
+  <text x="17" y="151" class="sans" font-size="14" font-weight="700" fill="#f8fafc">GAIA Hackathon Act 4</text>
+  <text x="17" y="169" class="sans" font-size="11.5" fill="#94a3b8">Smart Recycle computer-vision platform</text>
+  <rect x="313" y="99" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="329" y="113" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="373" y="126.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7dd3fc">HONORARY 1ST</text>
+  <text x="591" y="126.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2024</text>
+  <text x="329" y="151" class="sans" font-size="14" font-weight="700" fill="#f8fafc">UKMO Excellence Awards</text>
+  <text x="329" y="169" class="sans" font-size="11.5" fill="#94a3b8">FNTIC 1st Place AI · President Award</text>
+  <rect x="625" y="99" width="294" height="86" rx="11" fill="#0b0f14" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="641" y="113" width="88" height="20" rx="5" fill="#111822" stroke="#16202c" stroke-width="1"/>
+  <text x="685" y="126.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#08d3c7">CERTIFIED</text>
+  <text x="903" y="126.5" text-anchor="end" class="mono" font-size="10" fill="#64748b">2022</text>
+  <text x="641" y="151" class="sans" font-size="14" font-weight="700" fill="#f8fafc">NVIDIA Deep Learning Inst.</text>
+  <text x="641" y="169" class="sans" font-size="11.5" fill="#94a3b8">Fundamentals of Deep Learning &amp; GPU AI</text>
+</svg>

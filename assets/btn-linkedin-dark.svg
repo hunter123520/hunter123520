@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 68" width="150" height="68" fill="none">
+  <defs>
+    <linearGradient id="ck-dark-btn-linkedin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141c27"/>
+      <stop offset="100%" stop-color="#0d131c"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Key Switch Well -->
+  <rect x="1" y="1" width="148" height="66" rx="11" fill="#06080c" stroke="#1b2432" stroke-width="1.2"/>
+  <!-- 3D Bevel Skirt -->
+  <rect x="5" y="10" width="140" height="53" rx="8.5" fill="#0c121a"/>
+  <!-- Sculpted Keycap Surface -->
+  <rect x="6" y="4.5" width="138" height="52" rx="8" fill="url(#ck-dark-btn-linkedin)" stroke="#263345" stroke-width="1.1"/>
+  <line x1="14" y1="6.5" x2="136" y2="6.5" stroke="#2e3d52" stroke-width="1" stroke-opacity="0.7"/>
+
+  <!-- Brand Icon & LED -->
+  <g transform="translate(15, 13)"><rect x="1.5" y="1.5" width="13" height="13" rx="2.5" stroke="#38bdf8" stroke-width="1.3"/><circle cx="5.1" cy="5.2" r="0.9" fill="#38bdf8"/><rect x="4.4" y="6.9" width="1.4" height="4.8" fill="#38bdf8"/><path d="M7.4 6.9h1.3v.7c.35-.5.9-.85 1.65-.85 1.25 0 2.05.8 2.05 2.25v2.7h-1.4V9.25c0-.72-.35-1.15-1-1.15-.65 0-1.2.45-1.2 1.15v2.45H7.4V6.9z" fill="#38bdf8"/></g>
+  <circle cx="129" cy="18" r="3" fill="#38bdf8"/>
+
+  <!-- Keycap Legend & Sublabel -->
+  <text x="15" y="40.5" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">LINKEDIN</text>
+  <text x="15" y="51.5" class="mono" font-size="8.7" font-weight="600" fill="#94a3b8">Connect ↗</text>
+</svg>

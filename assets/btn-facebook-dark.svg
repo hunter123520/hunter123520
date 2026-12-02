@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 68" width="150" height="68" fill="none">
+  <defs>
+    <linearGradient id="ck-dark-btn-facebook" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141c27"/>
+      <stop offset="100%" stop-color="#0d131c"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Key Switch Well -->
+  <rect x="1" y="1" width="148" height="66" rx="11" fill="#06080c" stroke="#1b2432" stroke-width="1.2"/>
+  <!-- 3D Bevel Skirt -->
+  <rect x="5" y="10" width="140" height="53" rx="8.5" fill="#0c121a"/>
+  <!-- Sculpted Keycap Surface -->
+  <rect x="6" y="4.5" width="138" height="52" rx="8" fill="url(#ck-dark-btn-facebook)" stroke="#263345" stroke-width="1.1"/>
+  <line x1="14" y1="6.5" x2="136" y2="6.5" stroke="#2e3d52" stroke-width="1" stroke-opacity="0.7"/>
+
+  <!-- Brand Icon & LED -->
+  <g transform="translate(15, 13)"><rect x="1.5" y="1.5" width="13" height="13" rx="3" stroke="#60a5fa" stroke-width="1.3"/><path d="M9.7 8.5l.3-1.8H8.3V5.5c0-.5.24-.98 1.02-.98H10.1V3s-.7-.12-1.38-.12c-1.4 0-2.32.85-2.32 2.38v1.44H4.9v1.8h1.5v4.8h1.9V8.5h1.4z" fill="#60a5fa"/></g>
+  <circle cx="129" cy="18" r="3" fill="#60a5fa"/>
+
+  <!-- Keycap Legend & Sublabel -->
+  <text x="15" y="40.5" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">FACEBOOK</text>
+  <text x="15" y="51.5" class="mono" font-size="8.7" font-weight="600" fill="#94a3b8">Profile ↗</text>
+</svg>
